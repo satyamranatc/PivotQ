@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Favicon - Custom orange Compass matching PivotQ -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%23ff5a1f%22/><text y=%22.75em%22 x=%220.1em%22 font-size=%2265%22 fill=%22white%22>🧭</text></svg>" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Primary SEO Metadata -->
+    <title>PivotQ - AI Career Repositioning Blueprint & Roadmap Planner</title>
+    <meta name="title" content="PivotQ - AI Career Repositioning Blueprint & Roadmap Planner" />
+    <meta name="description" content="Stop guessing what comes next. Map your skills, calculate AI exposure risk, analyze logical reasoning, and generate custom learning roadmaps using the PivotQ blueprint." />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://pivotq.ai" />
+    <meta property="og:title" content="PivotQ - AI Career Repositioning Blueprint" />
+    <meta property="og:description" content="Map your skills, calculate AI exposure risk, and generate custom learning roadmaps using the PivotQ blueprint." />
+    <meta property="og:image" content="https://pivotq.ai/assets/og-cover.png" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:title" content="PivotQ - AI Career Repositioning Blueprint" />
+    <meta property="twitter:description" content="Map your skills, calculate AI exposure risk, and generate custom learning roadmaps using the PivotQ blueprint." />
+    <meta property="twitter:image" content="https://pivotq.ai/assets/og-cover.png" />
+
+    <!-- Security & Headers -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <!-- Google Fonts Preconnect and Load -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  </head>
+  <body class="bg-slate-50 text-slate-900 min-h-screen antialiased">
+    <!-- Root Container for React SPA -->
+    <div id="root">
+      <!-- Premium CSS Preloader (Visible only while React JS Bundle is loading) -->
+      <style>
+        .preloader-wrap {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          position: fixed;
+          inset: 0;
+          background: #f8fafc;
+          z-index: 9999;
+          font-family: 'Outfit', 'Inter', sans-serif;
+        }
+        .preloader-logo {
+          display: flex;
+          align-items: center;
+          gap: 12px;
+          margin-bottom: 24px;
+        }
+        .logo-box {
+          width: 40px;
+          height: 40px;
+          border-radius: 12px;
+          background: linear-gradient(135deg, #ff5a1f, #ff4500);
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          box-shadow: 0 10px 15px -3px rgba(255, 90, 31, 0.2);
+        }
+        .logo-box svg {
+          width: 20px;
+          height: 20px;
+          fill: none;
+          stroke: white;
+          stroke-width: 2;
+          animation: spin-slow 8s linear infinite;
+        }
+        .logo-text {
+          font-size: 24px;
+          font-weight: 900;
+          color: #0f172a;
+          letter-spacing: -0.025em;
+        }
+        .logo-span {
+          color: #ff5a1f;
+        }
+        .spinner-line {
+          width: 80px;
+          height: 3px;
+          background: #e2e8f0;
+          border-radius: 99px;
+          position: relative;
+          overflow: hidden;
+        }
+        .spinner-line::after {
+          content: '';
+          position: absolute;
+          left: -100%;
+          width: 100%;
+          height: 100%;
+          background: linear-gradient(90deg, #ff5a1f, #ff4500);
+          animation: loading-bar 1.5s infinite ease-in-out;
+        }
+        @keyframes spin-slow {
+          from { transform: rotate(0deg); }
+          to { transform: rotate(360deg); }
+        }
+        @keyframes loading-bar {
+          0% { left: -100%; }
+          50% { left: 0%; }
+          100% { left: 100%; }
+        }
+      </style>
+      <div class="preloader-wrap">
+        <div class="preloader-logo">
+          <div class="logo-box">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+          </div>
+          <span class="logo-text">Pivot<span class="logo-span">Q</span></span>
+        </div>
+        <div class="spinner-line"></div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
